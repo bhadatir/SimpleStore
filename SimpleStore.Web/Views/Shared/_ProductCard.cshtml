@@ -1,0 +1,13 @@
+@model SimpleStore.Core.Product
+<div class="card mb-3 shadow-sm">
+    <div class="card-body">
+        <h5 class="card-title">@Model.Name</h5>
+        <p class="card-text">$@Model.Price | Stock: @Model.Quantity | @Model.Category</p>
+        <div class="btn-group">
+            <a asp-action="Edit" asp-route-id="@Model.Id" class="btn">Edit</a>
+            <form asp-action="Delete" asp-route-id="@Model.Id" method="post" onsubmit="return confirm('Delete this?');">
+                <button type="submit" class="btn">Delete</button>
+            </form>
+        </div>
+    </div>
+</div>

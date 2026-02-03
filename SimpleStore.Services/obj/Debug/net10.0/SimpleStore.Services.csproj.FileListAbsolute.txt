@@ -1,0 +1,17 @@
+C:\Users\bhadatir\OneDrive - Roima Intelligence Inc\Desktop\ROIMA Intern task\SimpleStore\SimpleStore.Services\bin\Debug\net10.0\SimpleStore.Services.deps.json
+C:\Users\bhadatir\OneDrive - Roima Intelligence Inc\Desktop\ROIMA Intern task\SimpleStore\SimpleStore.Services\bin\Debug\net10.0\SimpleStore.Services.dll
+C:\Users\bhadatir\OneDrive - Roima Intelligence Inc\Desktop\ROIMA Intern task\SimpleStore\SimpleStore.Services\bin\Debug\net10.0\SimpleStore.Services.pdb
+C:\Users\bhadatir\OneDrive - Roima Intelligence Inc\Desktop\ROIMA Intern task\SimpleStore\SimpleStore.Services\bin\Debug\net10.0\SimpleStore.Core.dll
+C:\Users\bhadatir\OneDrive - Roima Intelligence Inc\Desktop\ROIMA Intern task\SimpleStore\SimpleStore.Services\bin\Debug\net10.0\SimpleStore.Data.dll
+C:\Users\bhadatir\OneDrive - Roima Intelligence Inc\Desktop\ROIMA Intern task\SimpleStore\SimpleStore.Services\bin\Debug\net10.0\SimpleStore.Data.pdb
+C:\Users\bhadatir\OneDrive - Roima Intelligence Inc\Desktop\ROIMA Intern task\SimpleStore\SimpleStore.Services\bin\Debug\net10.0\SimpleStore.Core.pdb
+C:\Users\bhadatir\OneDrive - Roima Intelligence Inc\Desktop\ROIMA Intern task\SimpleStore\SimpleStore.Services\obj\Debug\net10.0\SimpleStore.Services.csproj.AssemblyReference.cache
+C:\Users\bhadatir\OneDrive - Roima Intelligence Inc\Desktop\ROIMA Intern task\SimpleStore\SimpleStore.Services\obj\Debug\net10.0\SimpleStore.Services.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bhadatir\OneDrive - Roima Intelligence Inc\Desktop\ROIMA Intern task\SimpleStore\SimpleStore.Services\obj\Debug\net10.0\SimpleStore.Services.AssemblyInfoInputs.cache
+C:\Users\bhadatir\OneDrive - Roima Intelligence Inc\Desktop\ROIMA Intern task\SimpleStore\SimpleStore.Services\obj\Debug\net10.0\SimpleStore.Services.AssemblyInfo.cs
+C:\Users\bhadatir\OneDrive - Roima Intelligence Inc\Desktop\ROIMA Intern task\SimpleStore\SimpleStore.Services\obj\Debug\net10.0\SimpleStore.Services.csproj.CoreCompileInputs.cache
+C:\Users\bhadatir\OneDrive - Roima Intelligence Inc\Desktop\ROIMA Intern task\SimpleStore\SimpleStore.Services\obj\Debug\net10.0\SimpleSt.0994558D.Up2Date
+C:\Users\bhadatir\OneDrive - Roima Intelligence Inc\Desktop\ROIMA Intern task\SimpleStore\SimpleStore.Services\obj\Debug\net10.0\SimpleStore.Services.dll
+C:\Users\bhadatir\OneDrive - Roima Intelligence Inc\Desktop\ROIMA Intern task\SimpleStore\SimpleStore.Services\obj\Debug\net10.0\refint\SimpleStore.Services.dll
+C:\Users\bhadatir\OneDrive - Roima Intelligence Inc\Desktop\ROIMA Intern task\SimpleStore\SimpleStore.Services\obj\Debug\net10.0\SimpleStore.Services.pdb
+C:\Users\bhadatir\OneDrive - Roima Intelligence Inc\Desktop\ROIMA Intern task\SimpleStore\SimpleStore.Services\obj\Debug\net10.0\ref\SimpleStore.Services.dll

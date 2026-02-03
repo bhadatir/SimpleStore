@@ -1,0 +1,11 @@
+C:\Users\bhadatir\OneDrive - Roima Intelligence Inc\Desktop\ROIMA Intern task\SimpleStore\SimpleStore.Core\bin\Debug\net10.0\SimpleStore.Core.deps.json
+C:\Users\bhadatir\OneDrive - Roima Intelligence Inc\Desktop\ROIMA Intern task\SimpleStore\SimpleStore.Core\bin\Debug\net10.0\SimpleStore.Core.dll
+C:\Users\bhadatir\OneDrive - Roima Intelligence Inc\Desktop\ROIMA Intern task\SimpleStore\SimpleStore.Core\bin\Debug\net10.0\SimpleStore.Core.pdb
+C:\Users\bhadatir\OneDrive - Roima Intelligence Inc\Desktop\ROIMA Intern task\SimpleStore\SimpleStore.Core\obj\Debug\net10.0\SimpleStore.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bhadatir\OneDrive - Roima Intelligence Inc\Desktop\ROIMA Intern task\SimpleStore\SimpleStore.Core\obj\Debug\net10.0\SimpleStore.Core.AssemblyInfoInputs.cache
+C:\Users\bhadatir\OneDrive - Roima Intelligence Inc\Desktop\ROIMA Intern task\SimpleStore\SimpleStore.Core\obj\Debug\net10.0\SimpleStore.Core.AssemblyInfo.cs
+C:\Users\bhadatir\OneDrive - Roima Intelligence Inc\Desktop\ROIMA Intern task\SimpleStore\SimpleStore.Core\obj\Debug\net10.0\SimpleStore.Core.csproj.CoreCompileInputs.cache
+C:\Users\bhadatir\OneDrive - Roima Intelligence Inc\Desktop\ROIMA Intern task\SimpleStore\SimpleStore.Core\obj\Debug\net10.0\SimpleStore.Core.dll
+C:\Users\bhadatir\OneDrive - Roima Intelligence Inc\Desktop\ROIMA Intern task\SimpleStore\SimpleStore.Core\obj\Debug\net10.0\refint\SimpleStore.Core.dll
+C:\Users\bhadatir\OneDrive - Roima Intelligence Inc\Desktop\ROIMA Intern task\SimpleStore\SimpleStore.Core\obj\Debug\net10.0\SimpleStore.Core.pdb
+C:\Users\bhadatir\OneDrive - Roima Intelligence Inc\Desktop\ROIMA Intern task\SimpleStore\SimpleStore.Core\obj\Debug\net10.0\ref\SimpleStore.Core.dll

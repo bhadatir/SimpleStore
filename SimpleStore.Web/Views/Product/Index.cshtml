@@ -1,0 +1,15 @@
+﻿@model IEnumerable<SimpleStore.Core.Product>
+<div class="row">
+    <div class="col-9">
+        <h2>Products</h2>
+        <div class="row">
+            @foreach(var p in Model) {
+                <div class="col-4">@await Html.PartialAsync("_ProductCard", p)</div>
+            }
+        </div>
+    </div>
+    <div class="col-3">
+        <div>Total Products: @ViewBag.TotalCount</div>
+        <a asp-action="Create" class="btn w-100">Add New</a>
+    </div>
+</div>
